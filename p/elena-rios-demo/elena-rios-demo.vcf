@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+FN;CHARSET=UTF-8:Arq. Elena Ríos
+N;CHARSET=UTF-8:Ríos;Arq. Elena;;;
+TITLE;CHARSET=UTF-8:Directora de Proyectos
+ORG;CHARSET=UTF-8:Taller Aura (Demo)
+NOTE;CHARSET=UTF-8:Perfil de demostración NEXU Profesional. Arquitectura comercial y espacios sostenibles.
+TEL;TYPE=CELL:523300001122
+TEL;TYPE=CELL:3300001122
+EMAIL;TYPE=INTERNET:elena.demo@ejemplo.invalid
+URL:https://linkedin.com/in/elena-rios-demo
+URL:https://ejemplo.invalid
+END:VCARD
